@@ -63,7 +63,8 @@ The palette uses CSS custom properties for light/dark theming:
 ├── robots.txt          # Search engine directives
 ├── sitemap.xml         # Sitemap for SEO
 ├── vercel.json         # Vercel static deploy config
-└── LICENSE             # MIT License
+├── DEPLOY.md           # Deployment guide (Vercel)
+└── LICENSE             # Proprietary license (all rights reserved)
 ```
 
 ## Tech Stack
